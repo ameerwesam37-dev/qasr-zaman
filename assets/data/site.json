@@ -1,0 +1,41 @@
+{
+  "name": {
+    "ar": "قصر زمان",
+    "en": "Qasr Zaman"
+  },
+  "tagline": {
+    "ar": "تجربة تراثية تجمع الحكاية، الطعام، والضيافة",
+    "en": "A heritage experience blending story, food, and hospitality"
+  },
+  "description": {
+    "ar": "مطعم ومقهى تراثي في قلب الكرك، داخل بيت كركي عريق بني عام 1836. أعيد إحياء المكان عام 2026 مع الحفاظ على طابعه المعماري وتفاصيله الحجرية والأقواس القديمة.",
+    "en": "A heritage restaurant and café in the heart of Al-Karak, set in an old Karaki house built in 1836. Revived in 2026 while preserving its stone architecture and historic arches."
+  },
+  "phone": "0792393999",
+  "phoneDisplay": "0792393999",
+  "whatsapp": "https://wa.me/962792393999",
+  "instagram": "https://www.instagram.com/qasr.zaman/",
+  "instagramHandle": "@qasr.zaman",
+  "facebook": "https://www.facebook.com/search/top?q=%D9%82%D8%B5%D8%B1%20%D9%83%D8%A7%D9%86%20%D8%B2%D9%85%D8%A7%D9%86",
+  "facebookName": "قصر كان زمان",
+  "address": {
+    "ar": "الكرك – شارع الملك طلال",
+    "en": "Al-Karak – King Talal Street"
+  },
+  "hours": {
+    "ar": "9:00 صباحًا – 12:00 منتصف الليل",
+    "en": "9:00 AM – 12:00 AM"
+  },
+  "hoursShort": "9 AM - 12 AM",
+  "mapUrl": "https://www.google.com/maps/place/?q=place_id:ChIJk_cjQwBxAxURIZIMaJaNdVY",
+  "founded": "1836",
+  "reopened": "2026",
+  "services": [
+    { "ar": "واي فاي مجاني", "en": "Free Wi-Fi", "icon": "wifi" },
+    { "ar": "دورات مياه", "en": "Restrooms", "icon": "restroom" },
+    { "ar": "دفع إلكتروني", "en": "Electronic Payment", "icon": "card" },
+    { "ar": "جلسات خارجية", "en": "Outdoor Seating", "icon": "outdoor" },
+    { "ar": "توصيل", "en": "Delivery", "icon": "delivery" },
+    { "ar": "قهوة ومشروبات", "en": "Coffee & Drinks", "icon": "coffee" }
+  ]
+}

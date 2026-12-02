@@ -1,0 +1,264 @@
+{
+  "currency": "JOD",
+  "categories": [
+    {
+      "id": "main",
+      "name": { "ar": "الأطباق الرئيسية", "en": "Main Dishes" },
+      "sections": [
+        {
+          "name": { "ar": "المشاوي والأطباق", "en": "Grills & Plates" },
+          "columns": [
+            { "ar": "ربع كيلو", "en": "1/4 KG" },
+            { "ar": "نصف كيلو", "en": "1/2 KG" },
+            { "ar": "كيلو", "en": "1 KG" }
+          ],
+          "items": [
+            { "name": { "ar": "مشاوي مشكل", "en": "Mixed Grill" }, "prices": ["6.00", "10.00", "20.00"] },
+            { "name": { "ar": "شقف", "en": "Shqaf" }, "prices": ["—", "12.00", "24.00"] },
+            { "name": { "ar": "كباب", "en": "Kebab" }, "prices": ["5.00", "9.00", "18.00"] },
+            { "name": { "ar": "شيش طاووق", "en": "Shish Tawook" }, "prices": ["3.00", "6.00", "12.00"] }
+          ]
+        },
+        {
+          "name": { "ar": "أطباق مختارة", "en": "Selected Plates" },
+          "items": [
+            { "name": { "ar": "طبق أرز مندي - أوزي", "en": "Mandi/Ouzi Rice Plate" }, "price": "1.50" }
+          ]
+        },
+        {
+          "name": { "ar": "الفروج", "en": "Chicken" },
+          "columns": [
+            { "ar": "نصف فروجة", "en": "1/2 Chicken" },
+            { "ar": "فروجة", "en": "Whole Chicken" }
+          ],
+          "items": [
+            { "name": { "ar": "فروج تركي", "en": "Turkish Chicken" }, "prices": ["3.50", "7.00"] },
+            { "name": { "ar": "فروج لبناني", "en": "Lebanese Chicken" }, "prices": ["3.50", "7.00"] },
+            { "name": { "ar": "دجاج مسحب بالخضار", "en": "Boneless Chicken with Vegetables" }, "prices": ["4.00", "8.00"] }
+          ]
+        },
+        {
+          "name": { "ar": "أطباق خاصة", "en": "Specialties" },
+          "items": [
+            { "name": { "ar": "عرايس لحم بلدي (قطعتين)", "en": "Local Meat Arayes (2 pcs)" }, "price": "2.00" },
+            { "name": { "ar": "ستيك اللحم مع الخضار المشوي", "en": "Beef Steak with Grilled Vegetables" }, "price": "10.00" },
+            { "name": { "ar": "ستيك اللحم بالعسل", "en": "Honey Beef Steak" }, "price": "12.00" },
+            { "name": { "ar": "صدر الدجاج بالكريمة مع الخضار", "en": "Creamy Chicken Breast with Vegetables" }, "price": "8.00" },
+            { "name": { "ar": "صدر الدجاج مع الخضار المشوي", "en": "Chicken Breast with Grilled Vegetables" }, "price": "6.00" },
+            { "name": { "ar": "سمك فيليه", "en": "Fish Fillet" }, "price": "6.00" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fakhara",
+      "name": { "ar": "الفخاريات", "en": "Clay Pots" },
+      "sections": [
+        {
+          "name": { "ar": "فخاريات", "en": "Clay Pots" },
+          "columns": [
+            { "ar": "نصف كيلو / نصف دجاجة", "en": "1/2 KG / 1/2 Chicken" },
+            { "ar": "كيلو / 1 دجاجة", "en": "1 KG / Whole Chicken" }
+          ],
+          "items": [
+            { "name": { "ar": "فخارة لحمه بالخضار", "en": "Meat Clay Pot with Vegetables" }, "prices": ["—", "20.00"] },
+            { "name": { "ar": "فخارة كفتة بالطحينية", "en": "Kofta Clay Pot with Tahini" }, "prices": ["7.00", "14.00"] },
+            { "name": { "ar": "فخارة كفتة بالبندورة", "en": "Kofta Clay Pot with Tomato" }, "prices": ["6.00", "12.00"] },
+            { "name": { "ar": "فخارة دجاج بالخضار", "en": "Chicken Clay Pot with Vegetables" }, "prices": ["6.00", "12.00"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-coffee",
+      "name": { "ar": "القهوة الباردة", "en": "Cold Coffee" },
+      "sections": [
+        {
+          "name": { "ar": "القهوة الباردة", "en": "Cold Coffee" },
+          "items": [
+            { "name": { "ar": "آيس دارك موكا", "en": "Iced Dark Mocha" }, "price": "2.50" },
+            { "name": { "ar": "آيس وايت موكا", "en": "Iced White Mocha" }, "price": "2.50" },
+            { "name": { "ar": "آيس كوفي", "en": "Iced Coffee" }, "price": "2.50" },
+            { "name": { "ar": "آيس أمريكانو", "en": "Iced Americano" }, "price": "2.50" },
+            { "name": { "ar": "آيس التيه", "en": "Iced Latte" }, "price": "2.50" },
+            { "name": { "ar": "آيس سبانيش", "en": "Iced Spanish Latte" }, "price": "2.50" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-coffee",
+      "name": { "ar": "القهوة الساخنة", "en": "Hot Coffee" },
+      "sections": [
+        {
+          "name": { "ar": "القهوة الساخنة", "en": "Hot Coffee" },
+          "items": [
+            { "name": { "ar": "كراميل ماكياتو", "en": "Caramel Macchiato" }, "price": "2.50" },
+            { "name": { "ar": "وايت موكا", "en": "White Mocha" }, "price": "2.50" },
+            { "name": { "ar": "دارك موكا", "en": "Dark Mocha" }, "price": "2.50" },
+            { "name": { "ar": "أمريكان", "en": "American Coffee" }, "price": "2.00" },
+            { "name": { "ar": "أمريكانو", "en": "Americano" }, "price": "2.00" },
+            { "name": { "ar": "كابتشينو", "en": "Cappuccino" }, "price": "2.00" },
+            { "name": { "ar": "قهوة تركية سنجل", "en": "Turkish Coffee Single" }, "price": "1.00" },
+            { "name": { "ar": "قهوة تركية دبل", "en": "Turkish Coffee Double" }, "price": "1.50" },
+            { "name": { "ar": "اسبريسو دبل", "en": "Espresso Double" }, "price": "2.00" },
+            { "name": { "ar": "اسبريسو سنجل", "en": "Espresso Single" }, "price": "1.50" },
+            { "name": { "ar": "سبانيش التيه", "en": "Spanish Latte" }, "price": "2.50" },
+            { "name": { "ar": "التيه", "en": "Latte" }, "price": "2.00" }
+          ]
+        },
+        {
+          "name": { "ar": "إضافات", "en": "Add-ons" },
+          "items": [
+            { "name": { "ar": "فانيلا – كراميل – هيزلنت – أكسترا شوت", "en": "Vanilla – Caramel – Hazelnut – Extra Shot" }, "price": "0.50" },
+            { "name": { "ar": "حليب خالي من اللاكتوز – حليب جوز الهند – حليب اللوز", "en": "Lactose-Free Milk – Coconut Milk – Almond Milk" }, "price": "1.00" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frappe",
+      "name": { "ar": "فرابيه", "en": "Frappe" },
+      "sections": [
+        {
+          "name": { "ar": "فرابيه", "en": "Frappe" },
+          "items": [
+            { "name": { "ar": "فراب كاراميل", "en": "Caramel Frappe" }, "price": "3.00" },
+            { "name": { "ar": "فراب تشوكلت", "en": "Chocolate Frappe" }, "price": "3.00" },
+            { "name": { "ar": "فراب فانيلا", "en": "Vanilla Frappe" }, "price": "3.00" }
+          ]
+        },
+        {
+          "name": { "ar": "إضافات", "en": "Add-ons" },
+          "items": [
+            { "name": { "ar": "آيس كريم", "en": "Ice Cream" }, "price": "0.75" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smoothie",
+      "name": { "ar": "سموذي", "en": "Smoothies" },
+      "sections": [
+        {
+          "name": { "ar": "سموذي", "en": "Smoothies" },
+          "items": [
+            { "name": { "ar": "سموذي مكس بيري", "en": "Mixed Berry Smoothie" }, "price": "2.50" },
+            { "name": { "ar": "سموذي خوخ", "en": "Peach Smoothie" }, "price": "2.50" },
+            { "name": { "ar": "سموذي فراولة", "en": "Strawberry Smoothie" }, "price": "2.50" },
+            { "name": { "ar": "سموذي بلوبيري", "en": "Blueberry Smoothie" }, "price": "2.50" },
+            { "name": { "ar": "سموذي قصر زمان", "en": "Qasr Zaman Smoothie" }, "price": "3.00" },
+            { "name": { "ar": "سموذي مانجا وباشن", "en": "Mango & Passion Smoothie" }, "price": "2.50" },
+            { "name": { "ar": "سموذي باشن فروت", "en": "Passion Fruit Smoothie" }, "price": "2.50" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice",
+      "name": { "ar": "عصائر طبيعية", "en": "Fresh Juices" },
+      "sections": [
+        {
+          "name": { "ar": "عصائر طبيعية", "en": "Fresh Juices" },
+          "items": [
+            { "name": { "ar": "عصير مانجا", "en": "Mango Juice" }, "price": "2.00" },
+            { "name": { "ar": "عصير فراولة", "en": "Strawberry Juice" }, "price": "2.00" },
+            { "name": { "ar": "عصير برتقال", "en": "Orange Juice" }, "price": "2.00" },
+            { "name": { "ar": "عصير برتقال وليمون", "en": "Orange & Lemon Juice" }, "price": "2.00" },
+            { "name": { "ar": "عصير ليمون ونعنع", "en": "Lemon & Mint Juice" }, "price": "2.00" },
+            { "name": { "ar": "عصير كيوي وليمون", "en": "Kiwi & Lemon Juice" }, "price": "2.00" },
+            { "name": { "ar": "عصير أفوكادو", "en": "Avocado Juice" }, "price": "3.00" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocktail",
+      "name": { "ar": "كوكتيلات", "en": "Cocktails" },
+      "sections": [
+        {
+          "name": { "ar": "كوكتيلات", "en": "Cocktails" },
+          "items": [
+            { "name": { "ar": "كوكتيل قصر زمان", "en": "Qasr Zaman Cocktail" }, "price": "3.00" },
+            { "name": { "ar": "كوكتيل موز وحليب", "en": "Banana & Milk Cocktail" }, "price": "2.50" },
+            { "name": { "ar": "كوكتيل موز وفراولة وحليب", "en": "Banana, Strawberry & Milk Cocktail" }, "price": "2.50" },
+            { "name": { "ar": "كوكتيل مانجا وفراولة", "en": "Mango & Strawberry Cocktail" }, "price": "2.50" },
+            { "name": { "ar": "كوكتيل فراولة وحليب", "en": "Strawberry & Milk Cocktail" }, "price": "2.50" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milkshake",
+      "name": { "ar": "ميلك شيك", "en": "Milkshakes" },
+      "sections": [
+        {
+          "name": { "ar": "ميلك شيك", "en": "Milkshakes" },
+          "items": [
+            { "name": { "ar": "ميلك شيك تشوكلت", "en": "Chocolate Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك لوتس", "en": "Lotus Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك سنكرز", "en": "Snickers Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك فيريرو روشيه", "en": "Ferrero Rocher Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك مانجا", "en": "Mango Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "سكوب آيس كريم", "en": "Ice Cream Scoop" }, "price": "1.50" },
+            { "name": { "ar": "ميلك شيك فانيلا", "en": "Vanilla Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك عربية", "en": "Arabia Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك فراولة", "en": "Strawberry Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك كروكان", "en": "Croquant Milkshake" }, "price": "2.50" },
+            { "name": { "ar": "ميلك شيك قصر زمان", "en": "Qasr Zaman Milkshake" }, "price": "3.00" },
+            { "name": { "ar": "ميلك شيك أوريو", "en": "Oreo Milkshake" }, "price": "3.00" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mojito",
+      "name": { "ar": "موهيتو", "en": "Mojito" },
+      "sections": [
+        {
+          "name": { "ar": "موهيتو", "en": "Mojito" },
+          "items": [
+            { "name": { "ar": "موهيتو حلو", "en": "Sweet Mojito" }, "price": "3.00" },
+            { "name": { "ar": "موهيتو مكس", "en": "Mix Mojito" }, "price": "3.00" },
+            { "name": { "ar": "موهيتو رمان", "en": "Pomegranate Mojito" }, "price": "3.00" },
+            { "name": { "ar": "موهيتو رد بول", "en": "Red Bull Mojito" }, "price": "4.00" },
+            { "name": { "ar": "موهيتو باشن فروت", "en": "Passion Fruit Mojito" }, "price": "3.00" },
+            { "name": { "ar": "موهيتو كالسيك", "en": "Classic Mojito" }, "price": "3.00" },
+            { "name": { "ar": "موهيتو بلو كارلسرو", "en": "Blue Curacao Mojito" }, "price": "3.00" },
+            { "name": { "ar": "موهيتو حامض", "en": "Sour Mojito" }, "price": "3.00" },
+            { "name": { "ar": "موهيتو ستروبري", "en": "Strawberry Mojito" }, "price": "3.00" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-hot",
+      "name": { "ar": "مشروبات أخرى", "en": "Other Drinks" },
+      "sections": [
+        {
+          "name": { "ar": "سوفت درينك", "en": "Soft Drinks" },
+          "items": [
+            { "name": { "ar": "بوم بوم", "en": "Boom Boom" }, "price": "2.00" },
+            { "name": { "ar": "رد بول", "en": "Red Bull" }, "price": "2.00" },
+            { "name": { "ar": "آيس تي (خوخ - ليمون)", "en": "Iced Tea (Peach - Lemon)" }, "price": "1.50" },
+            { "name": { "ar": "مشروب غازي", "en": "Soft Drink" }, "price": "1.00" },
+            { "name": { "ar": "باربيكان بأنواعه", "en": "Barbican (All Flavors)" }, "price": "1.50" },
+            { "name": { "ar": "مياه غازية", "en": "Sparkling Water" }, "price": "1.50" }
+          ]
+        },
+        {
+          "name": { "ar": "مشروبات ساخنة", "en": "Hot Drinks" },
+          "items": [
+            { "name": { "ar": "هوت تشوكلت", "en": "Hot Chocolate" }, "price": "2.00" },
+            { "name": { "ar": "سحلب كلاسيك", "en": "Classic Sahlab" }, "price": "2.00" },
+            { "name": { "ar": "سحلب تشوكلت", "en": "Chocolate Sahlab" }, "price": "2.50" },
+            { "name": { "ar": "زنجبيل وعسل وليمون", "en": "Ginger, Honey & Lemon" }, "price": "1.50" },
+            { "name": { "ar": "شاي كرك", "en": "Karak Tea" }, "price": "1.50" },
+            { "name": { "ar": "شاي (أخضر - أحمر)", "en": "Tea (Green - Black)" }, "price": "1.00" },
+            { "name": { "ar": "زهورات بأنواعها", "en": "Herbal Infusions" }, "price": "1.00" }
+          ]
+        }
+      ]
+    }
+  ]
+}
